@@ -1,0 +1,51 @@
+{
+  "name": "antigravity-prism",
+  "displayName": "Antigravity Prism",
+  "description": "Eye-friendly obsidian dark theme family inspired by the Antigravity terminal palette — engineered to reduce halation and visual fatigue for Java, Python, TypeScript, and long reading sessions.",
+  "version": "1.0.0",
+  "publisher": "antigravity-prism",
+  "license": "MIT",
+  "icon": "icon.png",
+  "homepage": "https://github.com/kelinkelin/antigravity-prism-theme#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kelinkelin/antigravity-prism-theme.git"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "eye-care",
+    "java",
+    "obsidian",
+    "prism",
+    "anti-halation"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "Antigravity Prism Obsidian",
+        "label": "Antigravity Prism Obsidian",
+        "uiTheme": "vs-dark",
+        "path": "./themes/antigravity-prism-obsidian.json"
+      },
+      {
+        "id": "Antigravity Prism Deep",
+        "label": "Antigravity Prism Deep",
+        "uiTheme": "vs-dark",
+        "path": "./themes/antigravity-prism-deep.json"
+      },
+      {
+        "id": "Antigravity Prism Mist",
+        "label": "Antigravity Prism Mist",
+        "uiTheme": "vs-dark",
+        "path": "./themes/antigravity-prism-mist.json"
+      }
+    ]
+  }
+}

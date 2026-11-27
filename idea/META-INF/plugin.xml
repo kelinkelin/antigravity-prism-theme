@@ -1,0 +1,22 @@
+<idea-plugin>
+  <id>com.antigravity.prism.theme</id>
+  <name>Antigravity Prism Theme</name>
+  <version>1.0.0</version>
+  <vendor email="kelinwu6@gmail.com" url="https://github.com/kelinkelin/antigravity-prism-theme">Antigravity Prism</vendor>
+  <description><![CDATA[
+    <p><b>Antigravity Prism</b> is an eye-friendly obsidian dark theme family inspired by the Antigravity terminal palette.</p>
+    <ul>
+      <li><b>Antigravity Prism Obsidian</b> — Balanced daily anti-halation slate (#121318)</li>
+      <li><b>Antigravity Prism Deep</b> — Low-glare OLED dark closest to the native terminal (#0E0F13)</li>
+      <li><b>Antigravity Prism Mist</b> — Soft lifted slate for marathon code reading (#181A22)</li>
+    </ul>
+    <p>Tailored specifically for comfortable Java, Kotlin, Python, TypeScript, and terminal reading with muted punctuation noise and harmonized luminance.</p>
+  ]]></description>
+  <idea-version since-build="221.0"/>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="antigravity-prism-obsidian" path="/themes/antigravity-prism-obsidian.theme.json"/>
+    <themeProvider id="antigravity-prism-deep" path="/themes/antigravity-prism-deep.theme.json"/>
+    <themeProvider id="antigravity-prism-mist" path="/themes/antigravity-prism-mist.theme.json"/>
+  </extensions>
+</idea-plugin>
